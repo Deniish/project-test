@@ -2,10 +2,35 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Mulish, sans-serif;
 }
-
+@font-face {
+  font-family: 'GilroySemiBold';
+  src: url('/fonts/Gilroy-SemiBold/Gilroy-SemiBold.otf') format('opentype');
+}
+@font-face {
+  font-family: 'GilroyBold';
+  src: url('/fonts/Gilroy-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Mulish-SemiBold';
+  src: url('/fonts/static/Mulish-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Mulish-Bold';
+  src: url('/fonts/static/Mulish-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Mulish';
+  src: url('/fonts/static/Mulish-ExtraBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Mulish-Regular';
+  src: url('/fonts/static/Mulish-Regular.ttf') format('truetype');
+}
 body {
-  font-family: "Poppins", sans-serif;
+  /* font-family: "Poppins", sans-serif; */
+  font-family: Mulish, sans-serif;
   background: url("/Background.png") no-repeat center center fixed;
   background-size: cover;
   min-height: 100vh;
@@ -49,13 +74,16 @@ body {
 }
 
 .logo {
-  width: 180px;
+  width: 171.48px;
+  height: 94.462px;
+  flex-shrink: 0;
   margin-bottom: 40px;
 }
 
 .left-text {
   color: rgb(249, 226, 186);
   font-size: 39px;
+  font-family: 'GilroySemiBold', Arial, sans-serif;
   font-style: normal;
   font-weight: 550; /* or keep as 'normal' since font-family defines weight */
   line-height: 45px;
@@ -77,13 +105,19 @@ body {
 }
 
 .heading {
-  font-size: 32px;
-  font-weight: bold;
+  font-size: 34px;
+  font-weight: 500;
+   font-family: 'GilroySemiBold', Arial, sans-serif;
+  font-style: normal;
   color: #232323;
+  line-height: 42px;
+  letter-spacing: -0.5px;
+  max-width: 421px;
 }
 
 /* FORM STYLING */
-.form {margin-top: 20px;
+.form {
+  margin-top: 20px;
   display: flex;
   flex-direction: column;
 }
@@ -92,9 +126,11 @@ body {
   margin-top: 20px;
   font-weight: 550;
   font-size: 16px;
+  font-family: GilroySemiBold;
+  font-style: normal;
   margin-bottom: -10px;
   line-height: normal;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.207px;
   color: #343434;
 }
 
@@ -120,17 +156,21 @@ button {
   background-color: #00c38b;
   border: none;
   padding: 16px; /* more padding for height instead of fixed height */
-  font-size: 16px;
-  font-weight: bold;
   cursor: pointer;
   color: white;
   margin-bottom: 110px;
   width: 100%;          /* take full width of container */
   max-width: 450px;     /* don’t exceed your old size */
   min-height: 76px;     /* keep it tall enough for comfort */
-  
   border-radius: 20px;
   box-sizing: border-box; /* ensures padding doesn't break layout */
+  text-align: center;
+  font-family: GilroyBold;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 550;
+  line-height: normal;
+  letter-spacing: -0.562px;
 }
 
 @media (max-width: 500px) {
@@ -148,7 +188,8 @@ button {
    margin-top: 10px;
   color: #bdbdbd;
   font-weight: 600;
-    line-height: normal;
+  font-style: normal;
+    line-height: 1;
     letter-spacing: -0.5px;
 }
 .terms-link{
