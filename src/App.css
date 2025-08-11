@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: url("/Background.png") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+
+
+.page-container {
+  display: flex;
+  justify-content: flex-start; /* start from left */
+  align-items: flex-start;
+  min-height: 100vh;
+  
+  padding-left: 100px; /* <-- gap from left */
+}
+
+.content-box {
+  display: flex;
+  border-radius: 50px;
+  overflow: hidden;
+  background: white;
+  width: calc(100vw - 200px); /* subtract left+right gap */
+  max-width: 1600px;
+  min-height: 750px;
+  box-shadow: 0px 8px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+/* LEFT SIDE */
+.left {
+  flex: 1.2;
+  background: rgb(8, 75, 62);
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 50px 0 0 50px;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 40px;
+}
+
+.left-text {
+  color: rgb(249, 226, 186);
+  font-size: 39px;
+  font-style: normal;
+  font-weight: 550; /* or keep as 'normal' since font-family defines weight */
+  line-height: 45px;
+  max-width: 350px;
+  -webkit-text-stroke: 0.3px transparent; /* visually thins stroke */
+}
+
+
+/* RIGHT SIDE */
+.right {
+  flex: 2.05;
+  padding: 55px 52px;
+  /* padding: 60px; */
+  background: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #232323;
+}
+
+/* FORM STYLING */
+.form {margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form label {
+  margin-top: 20px;
+  font-weight: 550;
+  font-size: 16px;
+  margin-bottom: -10px;
+  line-height: normal;
+  letter-spacing: 0.2px;
+  color: #343434;
+}
+
+.form input {
+   display: block;
+     width: 80%; /* makes the line shorter */
+  
+  padding: 10px 0 1px 0; /* top | right | bottom | left */
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 1px solid black;
+  outline: none;
+  font-size: 13px;
+  background: transparent;
+  line-height: 20px;
+  color: #000;
+  caret-color: #000;
+}
+
+
+button {
+  margin-top: 30px;
+  background-color: #00c38b;
+  border: none;
+  padding: 16px; /* more padding for height instead of fixed height */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  margin-bottom: 110px;
+  width: 100%;          /* take full width of container */
+  max-width: 450px;     /* don’t exceed your old size */
+  min-height: 76px;     /* keep it tall enough for comfort */
+  
+  border-radius: 20px;
+  box-sizing: border-box; /* ensures padding doesn't break layout */
+}
+
+@media (max-width: 500px) {
+  button {
+    font-size: 14px; /* slightly smaller text on small screens */
+    min-height: 50px;
+  }
+}
+
+
+
+.terms,
+.login-text {
+  font-size: 14px;
+   margin-top: 10px;
+  color: #bdbdbd;
+  font-weight: 600;
+    line-height: normal;
+    letter-spacing: -0.5px;
+}
+.terms-link{
+  color:#bdbdbd;
+  font-weight: 600;
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+.terms-link:hover {
+  color: #bdbdbd;
+}
+.login-link{
+  font-weight: 600;
+  color: #19b07e;
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+.login-link:hover {
+  color: #19b07e;
+} 
+
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .content-box {
+    flex-direction: column;
+    width: 95%;
+    border-radius: 30px;
+  }
+
+  .left {
+    border-radius: 30px 30px 0 0;
+    align-items: center;
+    text-align: center;
+  }
+
+  .right {
+    border-radius: 0 0 30px 30px;
+  }
+}
